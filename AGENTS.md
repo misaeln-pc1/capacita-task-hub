@@ -1,5 +1,11 @@
 # AGENTS
 
+## Solicitudes de autorización
+
+Antes de responder, comprueba si pides autorización, incluso para un merge o al retomar un chat. Si la pides, abre con un panel independiente de 3–4 filas por decisión. Fondo negro completo, texto blanco, título **AUTORIZACIÓN DE MISAEL**, acción y objeto exactos, alcance o consecuencia y dos botones blancos con letras negras **Aceptar** y **Rechazar**. Nunca entierres la pregunta en el texto.
+
+Si el canal no admite ese diseño o botones que transmitan la respuesta, conserva el título y ambas opciones en un bloque destacado al inicio, con respuestas copiables que identifiquen el objeto. No simules botones. Sólo cuenta una respuesta expresa de Misael para ese alcance. El silencio, una preselección o una demostración dejan la decisión pendiente. Conserva las fórmulas específicas y no repitas permisos vigentes.
+
 ## Propósito
 
 Reglas para Atlas, Codex, Copilot, Jules, Gemini/Antigravity u otros agentes que trabajen con `capacita-task-hub` y el **Planificador Atlas**.
