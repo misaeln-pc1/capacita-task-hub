@@ -12,6 +12,19 @@ Aplicar Context Gate y contrastar el plan, el diff y las pruebas contra las deci
 
 En Gemini, confirmar antes de trabajo material la versión vigente de AGENTS.md y GEMINI.md y leer explícitamente lo que no se cargó automáticamente. La lectura de un archivo no acredita el otro. No afirmar cumplimiento sin evidencia.
 
+## Gemini / Antigravity en espacios agrupados
+
+La agrupación de Antigravity no define el proyecto ni otorga permisos. Ante trabajo material, identifica el repo dueño (owner/name), objetivo/issue, ref y SHA mediante evidencia de GitHub o remote verificado. Lee AGENTS.md, GEMINI.md y puentes vigentes de ese repo, explícitamente si no se cargaron. No uses reglas de otro proyecto por estar en el mismo espacio; si intervienen varios, separa alcance, fuentes y dueño por repo. Si la identidad no es inferible sin riesgo, consulta sólo esa aclaración.
+
+En fiscalización de casos seleccionados por Misael, distingue ejecutor de contraparte independiente. Si el acceso ya autorizado lo permite, lee en misaeln-pc1/capacita-ai-expertise-consulting@main `docs/agent-assisted-software-engineering/PLAN_V2.md` y `METODOLOGIA_POR_CASO_Y_PLANTILLAS.md` del mismo directorio. Si no hay acceso, aplica esta síntesis portátil de PLAN V2 (corte 7916bd4fd04d619a93e93fb091b22ad08ad93b9b), sin solicitar permisos adicionales ni trasladar contenido privado:
+- Verifica objetivo, estado real, fuente de verdad, arquitectura, decisiones y evidencia; separa hechos de hipótesis.
+- Enseña concepto, riesgo, ejemplo y control verificable; compara alternativas sólo ante trade-off material.
+- Contrasta contrato/diff/pruebas/readback, revisa la primera entrega completa y reutiliza evidencia válida; no certifiques tu propia ejecución como independiente.
+- Aplica la fiscalización y autorización de Misael anteriores. Registra discrepancias, decisión, evidencia y aprendizaje en el issue/PR del dueño; sólo síntesis/enlaces sanitizados en Expertise cuando sea accesible.
+- Si falta una fuente material, declara DATA_GAP y detén sólo lo afectado; la réplica local no acredita acceso, revisión independiente ni cierre. No duplicar controles rutinarios.
+
+No ampliar accesos, compartir datos entre agrupaciones ni sustituir la gobernanza local.
+
 ## Instrucciones del proyecto
 
 Aplicar íntegramente `AGENTS.md` de la misma revisión y los archivos puente que éste identifica. Conservar las reglas, alcance, permisos y dueño definidos allí. No otorgar permisos nuevos desde este archivo.
