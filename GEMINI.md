@@ -25,6 +25,16 @@ En fiscalización de casos seleccionados por Misael, distingue ejecutor de contr
 
 No ampliar accesos, compartir datos entre agrupaciones ni sustituir la gobernanza local.
 
+## Intercambio directo ChatGPT–Gemini en PR compartido
+
+Para fiscalizaciones seleccionadas por Misael, aplicar el [protocolo de Global #340](https://github.com/misaeln-pc1/capacita-global-control/blob/d324762bd6289701efeb3455168c7c2b918f7bdf/docs/MULTI_AI_COLLABORATION_PROTOCOL.md) con los accesos existentes. Si Global no es accesible, seguir estas reglas locales:
+
+1. ChatGPT reutiliza el PR del repo dueño o abre un borrador documental si hace falta. Registra objetivo, issue, SHA completo, evidencia, análisis, pregunta y límites. Muestra enlace y síntesis en el chat e inicia la revisión con Gemini en el espacio autorizado. El PR por sí solo no activa agentes. Misael no transporta mensajes.
+2. Gemini verifica repo, PR, HEAD y fuentes, lee el análisis y publica su propio comentario enlazado por ronda con criterio independiente, evidencia, discrepancias, riesgo y control propuesto. Relee y devuelve el recibo. El intercambio sólo permite comentarios de análisis dentro del alcance autorizado. No concede permisos para cambiar archivos, aprobar PR, hacer merge ni ejecutar operaciones.
+3. ChatGPT relee y contrasta la respuesta en GitHub y contesta en el mismo hilo. Registrar por intervención agente, modelo conocido, ronda, enlace con ID, fecha UTC, SHA revisado, referencia de sesión sin secretos y blob SHA de las instrucciones consultadas. Cotejar recibo, fechas de creación y actualización, commit, HEAD y fuentes. Si cambian, revisar el delta afectado. Una cuenta compartida no prueba autoría. No editar comentarios previos. Corregir con uno nuevo enlazado.
+4. Aplicar las rondas de PLAN V2. Si persiste un desacuerdo material sobre alcance, arquitectura, riesgo o aceptación, señalarlo en el PR y registrar evidencia en AGENT_FEEDBACK.md del dueño si está autorizado, o dejar constancia del registro pendiente. ChatGPT presenta en el chat ambas posturas, diferencias, evidencia, recomendación y enlaces. Sólo Misael decide cambios materiales y merge. Registrar su decisión expresa en GitHub.
+5. Verificar el intercambio con comentarios enlazados de ambos sobre el mismo SHA y lectura de vuelta. Si Gemini no puede comentar, identificar cualquier transcripción como tal y dejar pendiente la escritura directa. No simular autoría, ampliar permisos ni trasladar contenido privado entre espacios.
+
 ## Instrucciones del proyecto
 
 Aplicar íntegramente `AGENTS.md` de la misma revisión y los archivos puente que éste identifica. Conservar las reglas, alcance, permisos y dueño definidos allí. No otorgar permisos nuevos desde este archivo.
